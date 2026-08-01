@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Success Hub Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Login Protection -->
+    <script>
+
+        const isLoggedIn =
+            localStorage.getItem("isLoggedIn");
+
+        if (isLoggedIn !== "true") {
+            window.location.href = "login.html";
+        }
+
+    </script>
+
+</head>
+
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo-title">
+            🎓 Student Success Hub Pro
+        </div>
+
+
+        <div class="header-right">
+
+            <span id="dateTime"></span>
+
+            <button
+                class="theme-btn"
+                onclick="toggleTheme()">
+                🌙
+            </button>
+
+            <button
+                class="logout-btn"
+                onclick="logoutUser()">
+                🚪 Logout
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="dashboard">
+
+
+        <!-- ================= PROFILE ================= -->
+
+        <section class="profile-card">
+
+            <div class="profile-image">
+                👨‍🎓
+            </div>
+
+
+            <h2 id="studentName">
+                Student
+            </h2>
+
+
+            <p id="studentCourse">
+                CSE Student
+            </p>
+
+
+            <p id="studentSemester">
+                Semester 1
+            </p>
+
+
+            <div class="progress-container">
+
+                <div class="progress-bar">
+
+                    <div
+                        class="progress"
+                        id="progressBar">
+                        80%
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= CARDS ================= -->
+
+        <section class="cards-container">
+
+
+            <!-- Grade Checker -->
+
+            <div
+                class="card"
+                onclick="openGradeChecker()">
+
+                <div class="card-icon">
+                    🎓
+                </div>
+
+                <h3>
+                    Grade Checker
+                </h3>
+
+                <p>
+                    If Else Ladder
+                </p>
+
+            </div>
+
+
+
+            <!-- ATM -->
+
+            <div
+                class="card"
+                onclick="openATM()">
+
+                <div class="card-icon">
+                    🏦
+                </div>
+
+                <h3>
+                    ATM Simulation
+                </h3>
+
+                <p>
+                    Nested If Else
+                </p>
+
+            </div>
+
+
+
+            <!-- For Loop -->
+
+            <div
+                class="card"
+                onclick="openForLoop()">
+
+                <div class="card-icon">
+                    🔄
+                </div>
+
+                <h3>
+                    For Loop
+                </h3>
+
+                <p>
+                    Loop Example
+                </p>
+
+            </div>
+
+
+
+            <!-- While Loop -->
+
+            <div
+                class="card"
+                onclick="openWhileLoop()">
+
+                <div class="card-icon">
+                    🔁
+                </div>
+
+                <h3>
+                    While Loop
+                </h3>
+
+                <p>
+                    Loop Example
+                </p>
+
+            </div>
+
+
+
+            <!-- Do While -->
+
+            <div
+                class="card"
+                onclick="openDoWhile()">
+
+                <div class="card-icon">
+                    🔄
+                </div>
+
+                <h3>
+                    Do While
+                </h3>
+
+                <p>
+                    Loop Example
+                </p>
+
+            </div>
+
+
+
+            <!-- Table Generator -->
+
+            <div
+                class="card"
+                onclick="openTableGenerator()">
+
+                <div class="card-icon">
+                    📋
+                </div>
+
+                <h3>
+                    Table Generator
+                </h3>
+
+                <p>
+                    Multiplication Table
+                </p>
+
+            </div>
+
+
+
+            <!-- Guess Number -->
+
+            <div
+                class="card"
+                onclick="openGuessNumber()">
+
+                <div class="card-icon">
+                    🎲
+                </div>
+
+                <h3>
+                    Guess Number
+                </h3>
+
+                <p>
+                    Mini Game
+                </p>
+
+            </div>
+
+
+
+            <!-- About -->
+
+            <div
+                class="card"
+                onclick="openAbout()">
+
+                <div class="card-icon">
+                    ℹ️
+                </div>
+
+                <h3>
+                    About
+                </h3>
+
+                <p>
+                    Project Details
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ================= SCRIPT ================= -->
+
+    <script>
+
+        /* =========================================
+           GET CURRENT USER
+        ========================================= */
+
+        const currentUser =
+            JSON.parse(
+                localStorage.getItem("currentUser")
+            );
+
+
+        if (currentUser) {
+
+            document.getElementById("studentName")
+                .textContent =
+                currentUser.name;
+
+            document.getElementById("studentCourse")
+                .textContent =
+                currentUser.course + " Student";
+
+            document.getElementById("studentSemester")
+                .textContent =
+                "Semester " + currentUser.semester;
+
+        }
+
+
+
+        /* =========================================
+           DATE & TIME
+        ========================================= */
+
+        function updateDateTime() {
+
+            const now = new Date();
+
+            const options = {
+                weekday: "short",
+                month: "short",
+                day: "2-digit",
+                year: "numeric"
+            };
+
+            const date =
+                now.toLocaleDateString(
+                    "en-US",
+                    options
+                );
+
+            const time =
+                now.toLocaleTimeString();
+
+            document.getElementById("dateTime")
+                .textContent =
+                date + "  " + time;
+
+        }
+
+        updateDateTime();
+
+        setInterval(
+            updateDateTime,
+            1000
+        );
+
+
+
+        /* =========================================
+           LOGOUT
+        ========================================= */
+
+        function logoutUser() {
+
+            localStorage.removeItem(
+                "currentUser"
+            );
+
+            localStorage.removeItem(
+                "isLoggedIn"
+            );
+
+            window.location.href =
+                "login.html";
+
+        }
+
+
+
+        /* =========================================
+           DARK MODE
+        ========================================= */
+
+        function toggleTheme() {
+
+            document.body.classList.toggle(
+                "dark-mode"
+            );
+
+        }
+
+
+
+        /* =========================================
+           CARD FUNCTIONS
+        ========================================= */
+
+        function openGradeChecker() {
+
+            alert(
+                "Grade Checker 📚\n\n" +
+                "This section is ready for the Grade Checker."
+            );
+
+        }
+
+
+        function openATM() {
+
+            alert(
+                "ATM Simulation 🏦\n\n" +
+                "ATM Simulation section."
+            );
+
+        }
+
+
+        function openForLoop() {
+
+            alert(
+                "For Loop 🔄\n\n" +
+                "For Loop Example."
+            );
+
+        }
+
+
+        function openWhileLoop() {
+
+            alert(
+                "While Loop 🔁\n\n" +
+                "While Loop Example."
+            );
+
+        }
+
+
+        function openDoWhile() {
+
+            alert(
+                "Do While 🔄\n\n" +
+                "Do While Loop Example."
+            );
+
+        }
+
+
+        function openTableGenerator() {
+
+            alert(
+                "Table Generator 📋\n\n" +
+                "Multiplication Table Generator."
+            );
+
+        }
+
+
+        function openGuessNumber() {
+
+            alert(
+                "Guess Number 🎲\n\n" +
+                "Mini Guessing Game."
+            );
+
+        }
+
+
+        function openAbout() {
+
+            alert(
+                "Student Success Hub Pro 🎓\n\n" +
+                "A student-focused web application " +
+                "for learning, tracking and academic tools."
+            );
+
+        }
+
+    </script>
+
+
+    <!-- Existing JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

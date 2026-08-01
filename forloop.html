@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>For Loop Practice</title>
+
+    <link rel="stylesheet" href="forloop.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="loop-card">
+
+            <div class="icon">
+                🔄
+            </div>
+
+            <h1>For Loop Practice</h1>
+
+            <p class="subtitle">
+                Learn how a For Loop works
+            </p>
+
+
+            <label for="start">
+                Starting Number
+            </label>
+
+            <input
+                type="number"
+                id="start"
+                placeholder="Example: 1"
+            >
+
+
+            <label for="end">
+                Ending Number
+            </label>
+
+            <input
+                type="number"
+                id="end"
+                placeholder="Example: 10"
+            >
+
+
+            <button onclick="runForLoop()">
+                ▶ Run For Loop
+            </button>
+
+
+            <button
+                class="clear-btn"
+                onclick="clearOutput()">
+                🗑 Clear
+            </button>
+
+
+            <div id="result"></div>
+
+
+            <div id="explanation"
+                 class="explanation">
+            </div>
+
+
+            <button
+                class="back-btn"
+                onclick="goBack()">
+                ← Back to Dashboard
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="forloop.js"></script>
+
+</body>
+
+</html>

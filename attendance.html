@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Attendance Tracker - Student Success Hub</title>
+
+    <link rel="stylesheet" href="attendance.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📅 Attendance Tracker</h1>
+        <p>Track your subject-wise attendance</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Add Attendance -->
+        <section class="card">
+
+            <h2>➕ Add Attendance</h2>
+
+            <input
+                type="text"
+                id="subject"
+                placeholder="Enter subject name"
+            >
+
+            <input
+                type="number"
+                id="totalClasses"
+                placeholder="Total classes"
+                min="1"
+            >
+
+            <input
+                type="number"
+                id="attendedClasses"
+                placeholder="Attended classes"
+                min="0"
+            >
+
+            <button onclick="addAttendance()">
+                Add Attendance
+            </button>
+
+        </section>
+
+
+        <!-- Overall Summary -->
+        <section class="summary">
+
+            <div class="summary-card">
+                <span>📚</span>
+                <h3 id="subjectCount">0</h3>
+                <p>Subjects</p>
+            </div>
+
+            <div class="summary-card">
+                <span>✅</span>
+                <h3 id="totalAttended">0</h3>
+                <p>Classes Attended</p>
+            </div>
+
+            <div class="summary-card">
+                <span>📊</span>
+                <h3 id="overallPercentage">0%</h3>
+                <p>Overall Attendance</p>
+            </div>
+
+        </section>
+
+
+        <!-- Attendance List -->
+        <section class="card">
+
+            <h2>📖 Subject Attendance</h2>
+
+            <div id="attendanceList">
+
+                <p class="empty">
+                    No attendance records added yet.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>🎓 Student Success Hub | Learn • Practice • Succeed</p>
+    </footer>
+
+
+    <script src="attendance.js"></script>
+
+</body>
+
+</html>

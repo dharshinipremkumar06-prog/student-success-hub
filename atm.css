@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #172b8f,
+        #4169e1
+    );
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    padding: 20px;
+}
+
+.atm-container {
+    width: 100%;
+}
+
+.atm-card {
+
+    width: 420px;
+
+    max-width: 100%;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 15px 40px
+        rgba(0, 0, 0, 0.2);
+}
+
+
+/* ATM ICON */
+
+.atm-icon {
+
+    width: 80px;
+    height: 80px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    background: #e8edff;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 40px;
+}
+
+
+/* TITLE */
+
+h1 {
+
+    margin-top: 15px;
+
+    color: #172b8f;
+
+    font-size: 28px;
+}
+
+.subtitle {
+
+    color: #777;
+
+    margin: 8px 0 25px;
+}
+
+
+/* LABEL */
+
+label {
+
+    display: block;
+
+    text-align: left;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+
+    color: #333;
+}
+
+
+/* INPUT */
+
+input {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 16px;
+
+    text-align: center;
+}
+
+input:focus {
+
+    border-color: #4169e1;
+}
+
+
+/* BUTTON */
+
+button {
+
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #172b8f;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+
+    background: #4169e1;
+
+    transform: translateY(-2px);
+}
+
+
+/* BALANCE */
+
+.balance-box {
+
+    margin: 20px 0;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    background: #e8edff;
+}
+
+.balance-box p {
+
+    color: #555;
+
+    margin-bottom: 8px;
+}
+
+.balance-box h2 {
+
+    color: #172b8f;
+
+    font-size: 28px;
+}
+
+
+/* MESSAGE */
+
+#pinMessage,
+#message {
+
+    margin-top: 15px;
+
+    font-weight: bold;
+}
+
+
+/* HIDDEN */
+
+.hidden {
+    display: none;
+}
+
+
+/* BACK BUTTON */
+
+.back-btn {
+
+    background: white;
+
+    color: #172b8f;
+
+    border: 2px solid #172b8f;
+
+    margin-top: 20px;
+}
+
+.back-btn:hover {
+
+    background: #172b8f;
+
+    color: white;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+
+    .atm-card {
+
+        padding: 25px 20px;
+    }
+
+    h1 {
+
+        font-size: 24px;
+    }
+
+}

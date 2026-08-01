@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ATM Simulation</title>
+
+    <link rel="stylesheet" href="atm.css">
+</head>
+
+<body>
+
+    <div class="atm-container">
+
+        <div class="atm-card">
+
+            <div class="atm-icon">
+                🏦
+            </div>
+
+            <h1>ATM Simulation</h1>
+
+            <p class="subtitle">
+                Secure Banking System
+            </p>
+
+            <!-- PIN SECTION -->
+
+            <div id="pinSection">
+
+                <label>Enter ATM PIN</label>
+
+                <input
+                    type="password"
+                    id="pin"
+                    maxlength="4"
+                    placeholder="Enter 4 digit PIN"
+                >
+
+                <button onclick="verifyPIN()">
+                    🔐 Login
+                </button>
+
+                <p id="pinMessage"></p>
+
+            </div>
+
+
+            <!-- ATM MENU -->
+
+            <div id="atmSection" class="hidden">
+
+                <h2>Welcome! 💳</h2>
+
+                <div class="balance-box">
+
+                    <p>Available Balance</p>
+
+                    <h2>
+                        ₹<span id="balance">5000</span>
+                    </h2>
+
+                </div>
+
+
+                <button onclick="checkBalance()">
+                    💰 Check Balance
+                </button>
+
+                <button onclick="depositMoney()">
+                    💵 Deposit
+                </button>
+
+                <button onclick="withdrawMoney()">
+                    💸 Withdraw
+                </button>
+
+                <button
+                    class="back-btn"
+                    onclick="goBack()">
+                    ← Dashboard
+                </button>
+
+                <p id="message"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="atm.js"></script>
+
+</body>
+
+</html>

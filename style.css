@@ -1,0 +1,555 @@
+/* =========================================
+   STUDENT SUCCESS HUB PRO
+   MAIN STYLE SHEET
+========================================= */
+
+
+/* =========================================
+   BASIC RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #123aa0;
+    color: #222;
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+    width: 100%;
+    min-height: 80px;
+
+    background: white;
+
+    padding: 15px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #ddd;
+}
+
+.logo-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: #172b8f;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+/* Date & Time */
+
+#dateTime {
+    font-size: 16px;
+    color: #222;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   HEADER BUTTONS
+========================================= */
+
+.theme-btn,
+.logout-btn {
+    border: none;
+    cursor: pointer;
+
+    border-radius: 10px;
+
+    padding: 12px 18px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+/* Theme */
+
+.theme-btn {
+    background: #172b8f;
+    color: white;
+}
+
+.theme-btn:hover {
+    background: #4169e1;
+    transform: scale(1.05);
+}
+
+
+/* Logout */
+
+.logout-btn {
+    background: #172b8f;
+    color: white;
+}
+
+.logout-btn:hover {
+    background: #4169e1;
+    transform: scale(1.05);
+}
+
+
+/* =========================================
+   MAIN DASHBOARD
+========================================= */
+
+.dashboard {
+    width: 100%;
+
+    min-height: calc(100vh - 80px);
+
+    padding: 35px;
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 25px;
+
+    background: #123aa0;
+}
+
+
+/* =========================================
+   PROFILE CARD
+========================================= */
+
+.profile-card {
+    width: 280px;
+    min-width: 280px;
+
+    min-height: 430px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================
+   PROFILE IMAGE
+========================================= */
+
+.profile-image {
+    width: 105px;
+    height: 105px;
+
+    margin: 0 auto 15px;
+
+    border-radius: 50%;
+
+    background: #dcecff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 52px;
+}
+
+
+/* =========================================
+   STUDENT DETAILS
+========================================= */
+
+.profile-card h2 {
+    margin-top: 10px;
+    margin-bottom: 8px;
+
+    font-size: 25px;
+
+    color: #172b8f;
+}
+
+.profile-card p {
+    margin: 5px 0;
+
+    font-size: 16px;
+
+    color: #333;
+}
+
+
+/* =========================================
+   PROGRESS BAR
+========================================= */
+
+.progress-container {
+    width: 100%;
+
+    margin-top: 25px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 22px;
+
+    background: #e5e5e5;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.progress {
+    width: 80%;
+    height: 100%;
+
+    background: #4169e1;
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   CARDS CONTAINER
+========================================= */
+
+.cards-container {
+    flex: 1;
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(160px, 1fr));
+
+    gap: 20px;
+}
+
+
+/* =========================================
+   INDIVIDUAL CARD
+========================================= */
+
+.card {
+    min-height: 190px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 25px 15px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* Card Hover */
+
+.card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.18);
+}
+
+
+/* =========================================
+   CARD ICON
+========================================= */
+
+.card-icon {
+    font-size: 40px;
+
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   CARD TITLE
+========================================= */
+
+.card h3 {
+    margin: 5px 0 10px;
+
+    font-size: 20px;
+
+    color: #222;
+}
+
+
+/* =========================================
+   CARD DESCRIPTION
+========================================= */
+
+.card p {
+    margin: 0;
+
+    font-size: 15px;
+
+    color: #555;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================
+   DARK MODE
+========================================= */
+
+body.dark-mode {
+    background: #101827;
+
+    color: white;
+}
+
+
+/* Dark Header */
+
+body.dark-mode .header {
+    background: #182235;
+
+    border-bottom-color: #2c374b;
+}
+
+body.dark-mode .logo-title {
+    color: white;
+}
+
+body.dark-mode #dateTime {
+    color: white;
+}
+
+
+/* Dark Dashboard */
+
+body.dark-mode .dashboard {
+    background: #101827;
+}
+
+
+/* Dark Profile */
+
+body.dark-mode .profile-card {
+    background: #1d293b;
+
+    color: white;
+}
+
+body.dark-mode .profile-card h2 {
+    color: #ffffff;
+}
+
+body.dark-mode .profile-card p {
+    color: #d7dce5;
+}
+
+
+/* Dark Cards */
+
+body.dark-mode .card {
+    background: #1d293b;
+
+    color: white;
+}
+
+body.dark-mode .card h3 {
+    color: white;
+}
+
+body.dark-mode .card p {
+    color: #d7dce5;
+}
+
+
+/* =========================================
+   MOBILE / TABLET
+========================================= */
+
+
+/* Laptop / smaller desktop */
+
+@media (max-width: 1200px) {
+
+    .cards-container {
+        grid-template-columns:
+            repeat(3, minmax(160px, 1fr));
+    }
+
+}
+
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .dashboard {
+        flex-direction: column;
+
+        padding: 25px;
+    }
+
+    .profile-card {
+        width: 100%;
+        min-width: 100%;
+        min-height: auto;
+    }
+
+    .cards-container {
+        grid-template-columns:
+            repeat(2, minmax(160px, 1fr));
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 15px 20px;
+
+        text-align: center;
+    }
+
+    .header-right {
+        width: 100%;
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+    }
+
+    #dateTime {
+        font-size: 14px;
+    }
+
+    .dashboard {
+        padding: 15px;
+
+        gap: 15px;
+    }
+
+    .profile-card {
+        padding: 25px 15px;
+    }
+
+    .profile-image {
+        width: 90px;
+        height: 90px;
+
+        font-size: 42px;
+    }
+
+    .profile-card h2 {
+        font-size: 22px;
+    }
+
+    .profile-card p {
+        font-size: 14px;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+    }
+
+    .card {
+        min-height: 160px;
+
+        padding: 20px 15px;
+    }
+
+    .card-icon {
+        font-size: 35px;
+    }
+
+    .card h3 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 14px;
+    }
+
+    .theme-btn,
+    .logout-btn {
+        padding: 10px 15px;
+
+        font-size: 14px;
+    }
+
+}
+
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .logo-title {
+        font-size: 19px;
+    }
+
+    .dashboard {
+        padding: 10px;
+    }
+
+    .card {
+        border-radius: 15px;
+    }
+
+}

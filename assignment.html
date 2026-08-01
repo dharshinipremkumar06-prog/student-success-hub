@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assignment Tracker</title>
+
+    <link rel="stylesheet" href="assignment.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📝 Assignment Tracker</h1>
+        <p>Manage your assignments easily</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Add Assignment -->
+        <section class="card">
+
+            <h2>➕ Add Assignment</h2>
+
+            <input
+                type="text"
+                id="subject"
+                placeholder="Enter subject"
+            >
+
+            <input
+                type="text"
+                id="assignmentName"
+                placeholder="Enter assignment name"
+            >
+
+            <input
+                type="date"
+                id="dueDate"
+            >
+
+            <button onclick="addAssignment()">
+                Add Assignment
+            </button>
+
+        </section>
+
+
+        <!-- Summary -->
+        <section class="summary">
+
+            <div class="summary-card">
+                <h3 id="totalCount">0</h3>
+                <p>Total</p>
+            </div>
+
+            <div class="summary-card">
+                <h3 id="pendingCount">0</h3>
+                <p>Pending</p>
+            </div>
+
+            <div class="summary-card">
+                <h3 id="completedCount">0</h3>
+                <p>Completed</p>
+            </div>
+
+        </section>
+
+
+        <!-- Assignment List -->
+        <section class="card">
+
+            <h2>📚 My Assignments</h2>
+
+            <div id="assignmentList">
+
+                <p class="empty">
+                    No assignments added yet.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>🎓 Student Success Hub</p>
+    </footer>
+
+    <script src="assignment.js"></script>
+
+</body>
+</html>

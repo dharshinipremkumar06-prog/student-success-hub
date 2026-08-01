@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Study Planner</title>
+
+    <link rel="stylesheet" href="study.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="study-card">
+
+            <div class="icon">📚</div>
+
+            <h1>Study Planner</h1>
+
+            <p class="subtitle">
+                Plan your study and stay productive
+            </p>
+
+
+            <label for="subject">
+                Subject
+            </label>
+
+            <input
+                type="text"
+                id="subject"
+                placeholder="Example: DBMS"
+            >
+
+
+            <label for="topic">
+                Topic / Task
+            </label>
+
+            <input
+                type="text"
+                id="topic"
+                placeholder="Example: SQL Queries"
+            >
+
+
+            <label for="studyDate">
+                Study Date
+            </label>
+
+            <input
+                type="date"
+                id="studyDate"
+            >
+
+
+            <label for="studyTime">
+                Study Time
+            </label>
+
+            <input
+                type="time"
+                id="studyTime"
+            >
+
+
+            <button onclick="addStudyTask()">
+                ➕ Add Study Task
+            </button>
+
+
+            <button
+                class="clear-btn"
+                onclick="clearAllTasks()">
+                🗑 Clear All
+            </button>
+
+
+            <div class="summary">
+
+                <div>
+                    <span id="totalTasks">0</span>
+                    <small>Total</small>
+                </div>
+
+                <div>
+                    <span id="pendingTasks">0</span>
+                    <small>Pending</small>
+                </div>
+
+                <div>
+                    <span id="completedTasks">0</span>
+                    <small>Completed</small>
+                </div>
+
+            </div>
+
+
+            <div id="taskList"></div>
+
+
+            <button
+                class="back-btn"
+                onclick="goBack()">
+                ← Back to Dashboard
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="study.js"></script>
+
+</body>
+
+</html>
